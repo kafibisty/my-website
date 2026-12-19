@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ site_name }}</title>
+    <!-- static ফোল্ডার থেকে CSS যুক্ত করা -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="box">
+        <h1>{{ site_name }}-এ স্বাগতম!</h1>
+        <p>এটি আমার প্রথম Flask ওয়েবসাইট।</p>
+    </div>
+</body>
+</html>
